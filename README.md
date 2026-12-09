@@ -17,6 +17,7 @@
   <a href="https://lmsys.org/blog/">Blog</a> |
   <a href="https://slack.sglang.io/">Slack</a>
 </p>
+This is a test！
 
 SGLang is an open-source inference framework for large language, vision-language, and diffusion models, optimized for agentic workloads, large-scale serving, and RL rollouts. [SGLang Diffusion](https://docs.sglang.io/docs/sglang-diffusion) is its built-in engine for image, video, audio, and action generation, included in this repository and the `sglang` Python package.
 
